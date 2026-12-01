@@ -65,7 +65,10 @@ class SnippetsController extends BaseController {
 
 		return parent::view(['content', 'snippets/show'], [
 			'snippet' => $snippet,
-			'slug' => $slug
+			'slug' => $slug,
+			'_meta_title' => $snippet->get('title') . ' - AquaShell Snippet',
+			'_meta_description' => str_replace(["\r\n", "\r", "\n"], ' ', $snippet->get('description')),
+			'_meta_url' => url('/snippets/show/' . $id . '/' . $slug)
 		]);
 	}
 }
