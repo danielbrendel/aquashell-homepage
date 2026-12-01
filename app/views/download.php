@@ -74,6 +74,15 @@
 
                 <div class="info-list-content">Use the core scripting system in your own product.</div>
             </div>
+
+            <div class="info-list-item">
+                <div class="info-list-header">
+                    <div class="info-list-header-title">AquaShell EXE Builder</div>
+                    <div class="info-list-header-button"><a class="button is-link" href="https://github.com/danielbrendel/aquashell-exe-builder">Download</a></div>
+                </div>
+
+                <div class="info-list-content">Bundle multiple scripts into a single SFX executable.</div>
+            </div>
         </div>
 
         <h3>Scripted Apps downloads</h3>
