@@ -43,6 +43,11 @@ class EditorController extends BaseController {
 	{		
 		try {
 			$code = $request->params()->query('code', '');
+			$auth = $request->params()->query('auth', '');
+
+			if ((env('CE_AUTH')) && (env('CE_TOKEN') !== $auth)) {
+				throw new \Exception('Invalid token: ' . $auth);
+			}
 
 			$output = CodeRunnerModule::runCode($code);
 
