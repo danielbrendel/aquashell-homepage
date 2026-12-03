@@ -56,6 +56,7 @@
 								@else
 								&copy; {{ date('Y') }} by Daniel Brendel
 								@endif
+								|&nbsp;<a href="{{ env('APP_PERSONALGHLINK') }}">GitHub</a>
 							</div>
 						</div>
 					</div>
