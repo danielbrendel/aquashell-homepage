@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class represents your module
+ * Sitemap module
  */
 class SitemapModule {
     /**

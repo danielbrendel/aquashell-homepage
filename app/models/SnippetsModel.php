@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class extends the base model class and represents your associated table
+ * Snippets model
  */ 
 class SnippetsModel extends \Asatru\Database\Model {
     /**

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class specifies a migration
+ * Categories migration
  */
 class CategoriesModel_Migration {
     private $database = null;

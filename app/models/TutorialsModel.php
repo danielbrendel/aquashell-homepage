@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class extends the base model class and represents your associated table
+ * Tutorials model
  */ 
 class TutorialsModel extends \Asatru\Database\Model {
     /**

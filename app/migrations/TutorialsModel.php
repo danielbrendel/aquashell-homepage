@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class specifies a migration
+ * Tutorials migration
  */
 class TutorialsModel_Migration {
     private $database = null;

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class represents your module
+ * Code runner module
  */
 class CodeRunnerModule {
     /**

@@ -1,7 +1,7 @@
 <?php
 
 /**
- * This class specifies a migration
+ * Snippets migration
  */
 class SnippetsModel_Migration {
     private $database = null;
