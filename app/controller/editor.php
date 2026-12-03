@@ -45,6 +45,10 @@ class EditorController extends BaseController {
 			$code = $request->params()->query('code', '');
 			$auth = $request->params()->query('auth', '');
 
+			if (env('CE_RUNNER') !== 'local') {
+				throw new \Exception('Runner is not activated');
+			}
+
 			if ((env('CE_AUTH')) && (env('CE_TOKEN') !== $auth)) {
 				throw new \Exception('Invalid token: ' . $auth);
 			}
@@ -75,6 +79,10 @@ class EditorController extends BaseController {
 		try {
 			$code = $request->params()->query('code', '');
 			$auth = $request->params()->query('auth', '');
+
+			if (env('CE_RUNNER') !== 'remote') {
+				throw new \Exception('Runner is not activated');
+			}
 
 			$response = RemoteRunnerModule::runCode($code, $auth);
 
