@@ -2,7 +2,7 @@
     <h2 class="is-font-headline">Documentation</h2>
 
     <div class="doc-buttons">
-        <span><a id="button-aquashell" href="javascript:void(0);" onclick="window.vue.showDocumentation('aquashell');">Shell</a></span> | <span><a id="button-scripting" href="javascript:void(0);" onclick="window.vue.showDocumentation('scripting');">Scripting</a></span> | <span><a id="button-reference" href="javascript:void(0);" onclick="window.vue.showDocumentation('reference');">Command Reference</a></span>
+        <span><a id="button-aquashell" href="javascript:void(0);" onclick="window.vue.showDocumentation('aquashell');">Shell</a></span> | <span><a id="button-scripting" href="javascript:void(0);" onclick="window.vue.showDocumentation('scripting');">Scripting</a></span> | <span><a id="button-reference" href="javascript:void(0);" onclick="window.vue.showDocumentation('reference');">Command Reference</a></span> | <span><a id="button-exe-builder" href="javascript:void(0);" onclick="window.vue.showDocumentation('exe-builder');">EXE Builder</a></span>
     </div>
 
     <div class="doc-copy-link">
@@ -19,5 +19,9 @@
 
     <div class="is-hidden" id="documentation-reference">
         {!! $reference_doc !!}
+    </div>
+
+    <div class="is-hidden" id="documentation-exe-builder">
+        {!! $exe_builder_doc !!}
     </div>
 </div>

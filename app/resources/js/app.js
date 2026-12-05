@@ -73,7 +73,7 @@ window.spawnVueInstance = function(elem) {
             },
 
             showDocumentation: function(elem) {
-                let elems = ['aquashell', 'scripting', 'reference'];
+                let elems = ['aquashell', 'scripting', 'reference', 'exe-builder'];
                 elems.forEach(function(e, i) {
                     let el = document.getElementById('documentation-' + e);
                     if (!el.classList.contains('is-hidden')) {

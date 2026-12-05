@@ -64,6 +64,7 @@ class IndexController extends BaseController {
 		$shell_doc = $pd->text(file_get_contents(app_path('/resources/md/shell.md')));
         $scripting_doc = $pd->text(file_get_contents(app_path('/resources/md/scripting.md')));
 		$reference_doc = $pd->text(file_get_contents(app_path('/resources/md/reference.md')));
+		$exe_builder_doc = $pd->text(file_get_contents(app_path('/resources/md/exe-builder.md')));
 
 		$tab = $request->params()->query('tab', 'aquashell');
 
@@ -71,6 +72,7 @@ class IndexController extends BaseController {
 			'shell_doc' => $shell_doc,
 			'scripting_doc' => $scripting_doc,
 			'reference_doc' => $reference_doc,
+			'exe_builder_doc' => $exe_builder_doc,
 			'tab' => $tab
 		]);
 	}
